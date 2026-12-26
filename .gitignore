@@ -1,0 +1,11 @@
+outputs/
+TestProfile/
+**/TestProfile/
+src/bundle.html
+src/app.ico
+src/gitlab-*/
+src/py/
+src/package/
+src/check.ts
+src/sample.cjs
+src/bundle-en.html

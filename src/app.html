@@ -1,0 +1,18 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'"><title>DevVault</title>
+<style>@@style.css@@</style>
+<body><aside></aside><section></section><main></main><dialog></dialog><div id="toast"></div>
+<script>
+const post=s=>chrome.webview.postMessage(s)
+window.onerror=(m,u,l,c,e)=>{post('ERROR '+m+' '+l+' '+e?.stack);document.querySelector('#toast').textContent=m}
+</script>
+<script>@@marked.min.js@@
+</script><script>@@purify.min.js@@
+</script><script>@@highlight.min.js@@
+</script><script>@@lucide.min.js@@
+</script><script>@@seed.js@@
+</script><script>@@app.js@@
+</script><script>@@learn.js@@
+start()
+@@test.js@@
+/*TEST*/</script></body></html>
+

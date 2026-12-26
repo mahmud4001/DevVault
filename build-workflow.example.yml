@@ -1,0 +1,18 @@
+name: Windows build
+on:
+  push:
+  pull_request:
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build DevVault
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force outputs
+          ./src/build.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: DevVault-Windows-x64
+          path: outputs/DevVault.exe
